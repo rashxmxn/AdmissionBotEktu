@@ -1,0 +1,11 @@
+# Requirements for Educational Program Bot
+
+# Telegram bot framework (aiogram 3.x)
+aiogram==3.15.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Excel parsing (only needed for migration)
+pandas==2.1.4
+openpyxl==3.1.2
